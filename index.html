@@ -671,6 +671,19 @@ footer{background:var(--cream2);border-top:1px solid var(--ink-ghost);padding:cl
 .pname-maker { font-size: 0.68rem; color: var(--ink-mid); display: block; }
 .pname-product { font-size: 0.72rem; display: block; color: var(--ink-soft); }
 .pname-long .pname-product { font-size: 0.60rem; }
+
+/* 2026-12-30：スマホの字を 10.5px 以上に（TAKA Y）。並びと色は変えない */
+@media(max-width:768px){
+  .pprice{font-size:11px;line-height:1.6}
+  .pfor{font-size:11px;line-height:1.7}
+  .taka-quote{font-size:11.5px;line-height:1.8}
+  .pname-maker,.pname-product{font-size:11px}
+  .plink{font-size:11px;letter-spacing:.06em}
+  .plbl{font-size:10.5px;white-space:normal;line-height:1.4}
+  .cf{flex-wrap:wrap;gap:.5rem .6rem}
+  .pname-product{font-size:11px !important}
+  .fbtn,.ftab,.pnote,.ec-note,.why-copy,.hero-hint,.btn-line-sm,.btn-ln-alt{font-size:10.5px}
+}
 </style>
 </head>
 <body>
